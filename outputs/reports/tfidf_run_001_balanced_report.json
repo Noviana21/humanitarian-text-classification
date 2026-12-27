@@ -1,0 +1,81 @@
+{
+    "experiment": "balanced",
+    "run": "tfidf_run_001",
+    "accuracy": 0.7307840369562428,
+    "class_weight": "balanced",
+    "classification_report": {
+        "caution_and_advice": {
+            "precision": 0.6048265460030166,
+            "recall": 0.7290909090909091,
+            "f1-score": 0.6611706512778236,
+            "support": 550.0
+        },
+        "displaced_people_and_evacuations": {
+            "precision": 0.8502415458937198,
+            "recall": 0.8606356968215159,
+            "f1-score": 0.8554070473876063,
+            "support": 409.0
+        },
+        "infrastructure_and_utility_damage": {
+            "precision": 0.7669345579793341,
+            "recall": 0.8038507821901324,
+            "f1-score": 0.7849588719153937,
+            "support": 831.0
+        },
+        "injured_or_dead_people": {
+            "precision": 0.8939597315436242,
+            "recall": 0.8927613941018767,
+            "f1-score": 0.8933601609657947,
+            "support": 746.0
+        },
+        "missing_or_found_people": {
+            "precision": 0.6190476190476191,
+            "recall": 0.7222222222222222,
+            "f1-score": 0.6666666666666666,
+            "support": 36.0
+        },
+        "not_humanitarian": {
+            "precision": 0.50625,
+            "recall": 0.6288819875776398,
+            "f1-score": 0.5609418282548476,
+            "support": 644.0
+        },
+        "other_relevant_information": {
+            "precision": 0.5699132111861138,
+            "recall": 0.47815533980582525,
+            "f1-score": 0.5200175978882534,
+            "support": 1236.0
+        },
+        "requests_or_urgent_needs": {
+            "precision": 0.43301435406698563,
+            "recall": 0.6856060606060606,
+            "f1-score": 0.530791788856305,
+            "support": 264.0
+        },
+        "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8661899897854954,
+            "recall": 0.7822878228782287,
+            "f1-score": 0.8221037324285022,
+            "support": 2168.0
+        },
+        "sympathy_and_support": {
+            "precision": 0.8390532544378698,
+            "recall": 0.7799779977997799,
+            "f1-score": 0.8084378563283923,
+            "support": 909.0
+        },
+        "accuracy": 0.7307840369562428,
+        "macro avg": {
+            "precision": 0.6949430809943778,
+            "recall": 0.7363470213094191,
+            "f1-score": 0.7103856201969586,
+            "support": 7793.0
+        },
+        "weighted avg": {
+            "precision": 0.7432642767751796,
+            "recall": 0.7307840369562428,
+            "f1-score": 0.7336790795814292,
+            "support": 7793.0
+        }
+    }
+}

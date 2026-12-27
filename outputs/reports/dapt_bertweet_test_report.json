@@ -1,0 +1,213 @@
+{
+    "model": "DAPT-BERTweet",
+    "checkpoint": "models\\dapt_bertweet_run_001\\best",
+    "dataset": "QCRI/HumAID-all",
+    "split": "test",
+    "test_samples": 15160,
+    "num_classes": 10,
+    "max_length": 128,
+    "batch_size": 2,
+    "precision": "FP16",
+    "test_loss": 0.6197720245824325,
+    "accuracy": 0.7903034300791557,
+    "precision_macro": 0.7782404300917233,
+    "recall_macro": 0.768006785260055,
+    "macro_f1": 0.7713456002839434,
+    "classification_report": {
+        "caution_and_advice": {
+            "precision": 0.6867891513560805,
+            "recall": 0.7336448598130841,
+            "f1-score": 0.7094441934026209,
+            "support": 1070.0
+        },
+        "displaced_people_and_evacuations": {
+            "precision": 0.8691476590636255,
+            "recall": 0.9164556962025316,
+            "f1-score": 0.8921749845964264,
+            "support": 790.0
+        },
+        "infrastructure_and_utility_damage": {
+            "precision": 0.792528735632184,
+            "recall": 0.8528138528138528,
+            "f1-score": 0.8215668751861781,
+            "support": 1617.0
+        },
+        "injured_or_dead_people": {
+            "precision": 0.9081967213114754,
+            "recall": 0.9571527297857636,
+            "f1-score": 0.9320323014804845,
+            "support": 1447.0
+        },
+        "missing_or_found_people": {
+            "precision": 0.8688524590163934,
+            "recall": 0.7361111111111112,
+            "f1-score": 0.7969924812030075,
+            "support": 72.0
+        },
+        "not_humanitarian": {
+            "precision": 0.6552028218694885,
+            "recall": 0.5967871485943775,
+            "f1-score": 0.6246321984026902,
+            "support": 1245.0
+        },
+        "other_relevant_information": {
+            "precision": 0.6300607287449392,
+            "recall": 0.5172413793103449,
+            "f1-score": 0.568104038329911,
+            "support": 2407.0
+        },
+        "requests_or_urgent_needs": {
+            "precision": 0.6546184738955824,
+            "recall": 0.6257197696737045,
+            "f1-score": 0.6398429833169774,
+            "support": 521.0
+        },
+        "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8499452354874042,
+            "recall": 0.9196492059729794,
+            "f1-score": 0.8834244080145719,
+            "support": 4219.0
+        },
+        "sympathy_and_support": {
+            "precision": 0.8670623145400593,
+            "recall": 0.8244920993227991,
+            "f1-score": 0.8452415389065664,
+            "support": 1772.0
+        },
+        "accuracy": 0.7903034300791557,
+        "macro avg": {
+            "precision": 0.7782404300917233,
+            "recall": 0.768006785260055,
+            "f1-score": 0.7713456002839434,
+            "support": 15160.0
+        },
+        "weighted avg": {
+            "precision": 0.7833391374022374,
+            "recall": 0.7903034300791557,
+            "f1-score": 0.7850803856710035,
+            "support": 15160.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            785,
+            25,
+            55,
+            6,
+            0,
+            9,
+            151,
+            6,
+            21,
+            12
+        ],
+        [
+            9,
+            724,
+            5,
+            5,
+            0,
+            5,
+            8,
+            4,
+            25,
+            5
+        ],
+        [
+            31,
+            11,
+            1379,
+            24,
+            0,
+            30,
+            92,
+            4,
+            16,
+            30
+        ],
+        [
+            0,
+            2,
+            12,
+            1385,
+            4,
+            18,
+            5,
+            1,
+            8,
+            12
+        ],
+        [
+            0,
+            0,
+            0,
+            11,
+            53,
+            0,
+            5,
+            0,
+            1,
+            2
+        ],
+        [
+            21,
+            6,
+            59,
+            30,
+            1,
+            743,
+            296,
+            14,
+            49,
+            26
+        ],
+        [
+            257,
+            22,
+            185,
+            30,
+            0,
+            278,
+            1245,
+            27,
+            295,
+            68
+        ],
+        [
+            16,
+            4,
+            6,
+            5,
+            1,
+            8,
+            18,
+            326,
+            125,
+            12
+        ],
+        [
+            15,
+            31,
+            23,
+            8,
+            2,
+            18,
+            122,
+            63,
+            3880,
+            57
+        ],
+        [
+            9,
+            8,
+            16,
+            21,
+            0,
+            25,
+            34,
+            53,
+            145,
+            1461
+        ]
+    ]
+}

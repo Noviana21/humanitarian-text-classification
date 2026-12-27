@@ -1,0 +1,18 @@
+[
+    {
+        "model": "BERTweet",
+        "test_loss": 0.6164947533670391,
+        "accuracy": 0.79188654353562,
+        "precision_macro": 0.7763229110863124,
+        "recall_macro": 0.7691993648529536,
+        "macro_f1": 0.7715143365259098
+    },
+    {
+        "model": "DAPT-BERTweet",
+        "test_loss": 0.6197720245824325,
+        "accuracy": 0.7903034300791557,
+        "precision_macro": 0.7782404300917233,
+        "recall_macro": 0.768006785260055,
+        "macro_f1": 0.7713456002839434
+    }
+]

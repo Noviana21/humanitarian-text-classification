@@ -1,0 +1,221 @@
+{
+    "run": "bertweet_run_002",
+    "model": "vinai/bertweet-base",
+    "dataset": "QCRI/HumAID-all",
+    "train_samples": 53531,
+    "validation_samples": 7793,
+    "num_classes": 10,
+    "max_length": 128,
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "batch_size": 2,
+    "gradient_accumulation_steps": 8,
+    "effective_batch_size": 16,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "precision": "FP16",
+    "gradient_checkpointing": true,
+    "class_weight": null,
+    "validation_loss": 0.6373860777908024,
+    "accuracy": 0.7818555113563455,
+    "precision_macro": 0.76294795687137,
+    "recall_macro": 0.7620309740248417,
+    "macro_f1": 0.7611590962120524,
+    "classification_report": {
+        "caution_and_advice": {
+            "precision": 0.6821192052980133,
+            "recall": 0.7490909090909091,
+            "f1-score": 0.7140381282495667,
+            "support": 550.0
+        },
+        "displaced_people_and_evacuations": {
+            "precision": 0.8785714285714286,
+            "recall": 0.902200488997555,
+            "f1-score": 0.8902291917973462,
+            "support": 409.0
+        },
+        "infrastructure_and_utility_damage": {
+            "precision": 0.7647058823529411,
+            "recall": 0.8291215403128761,
+            "f1-score": 0.7956120092378753,
+            "support": 831.0
+        },
+        "injured_or_dead_people": {
+            "precision": 0.9137709137709138,
+            "recall": 0.9517426273458445,
+            "f1-score": 0.9323703217334208,
+            "support": 746.0
+        },
+        "missing_or_found_people": {
+            "precision": 0.8181818181818182,
+            "recall": 0.75,
+            "f1-score": 0.782608695652174,
+            "support": 36.0
+        },
+        "not_humanitarian": {
+            "precision": 0.6430976430976431,
+            "recall": 0.593167701863354,
+            "f1-score": 0.617124394184168,
+            "support": 644.0
+        },
+        "other_relevant_information": {
+            "precision": 0.6238716148445336,
+            "recall": 0.5032362459546925,
+            "f1-score": 0.5570980743394537,
+            "support": 1236.0
+        },
+        "requests_or_urgent_needs": {
+            "precision": 0.6053639846743295,
+            "recall": 0.5984848484848485,
+            "f1-score": 0.6019047619047619,
+            "support": 264.0
+        },
+        "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8493506493506493,
+            "recall": 0.9049815498154982,
+            "f1-score": 0.8762840553818669,
+            "support": 2168.0
+        },
+        "sympathy_and_support": {
+            "precision": 0.8504464285714286,
+            "recall": 0.8382838283828383,
+            "f1-score": 0.8443213296398892,
+            "support": 909.0
+        },
+        "accuracy": 0.7818555113563455,
+        "macro avg": {
+            "precision": 0.76294795687137,
+            "recall": 0.7620309740248417,
+            "f1-score": 0.7611590962120524,
+            "support": 7793.0
+        },
+        "weighted avg": {
+            "precision": 0.7751345841117603,
+            "recall": 0.7818555113563455,
+            "f1-score": 0.7768351816126311,
+            "support": 7793.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            412,
+            7,
+            21,
+            1,
+            0,
+            4,
+            82,
+            1,
+            12,
+            10
+        ],
+        [
+            6,
+            369,
+            4,
+            5,
+            0,
+            1,
+            10,
+            3,
+            11,
+            0
+        ],
+        [
+            28,
+            3,
+            689,
+            9,
+            1,
+            24,
+            45,
+            2,
+            12,
+            18
+        ],
+        [
+            3,
+            3,
+            8,
+            710,
+            4,
+            7,
+            3,
+            0,
+            3,
+            5
+        ],
+        [
+            0,
+            0,
+            1,
+            5,
+            27,
+            0,
+            1,
+            0,
+            2,
+            0
+        ],
+        [
+            13,
+            8,
+            38,
+            13,
+            0,
+            382,
+            146,
+            14,
+            15,
+            15
+        ],
+        [
+            121,
+            11,
+            106,
+            16,
+            1,
+            146,
+            622,
+            18,
+            145,
+            50
+        ],
+        [
+            7,
+            4,
+            3,
+            0,
+            0,
+            7,
+            6,
+            158,
+            70,
+            9
+        ],
+        [
+            11,
+            12,
+            20,
+            10,
+            0,
+            14,
+            69,
+            43,
+            1962,
+            27
+        ],
+        [
+            3,
+            3,
+            11,
+            8,
+            0,
+            9,
+            13,
+            22,
+            78,
+            762
+        ]
+    ]
+}
