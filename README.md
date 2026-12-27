@@ -166,6 +166,6 @@ Machine Learning II Project
 ## Acknowledgements
 
 - BERTweet: https://github.com/VinAIResearch/BERTweet
-- HumAID Dataset: https://crisisnlp.qcri.org/humaid_dataset.html
+- HumAID Dataset: https://huggingface.co/datasets/QCRI/HumAID-all/viewer/default/test
 - Hugging Face: https://huggingface.co/
 - Streamlit: https://streamlit.io/
